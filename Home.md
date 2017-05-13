@@ -16,6 +16,6 @@ Welcome to the flyme6helper wiki!
 ###### 请先确保xposed和插件已经启用，已经授权插件root权限，并且当前主题美化版本被支持。提交BUG需要提供当前系统版本，flyme版本，主题美化版本信息以及xposed的开机日志。
 
 #### 插件更新
- 插件更新的时候 xposed installer 必须是在后台运行的，否则插件十有八九会无法生效。
- 具体原因自己看xposed 的日志。
+###### 插件更新的时候 xposed installer 必须是在后台运行的，否则插件十有八九会无法生效。
+###### 具体原因自己看xposed 的日志。
  
